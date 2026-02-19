@@ -1,0 +1,14 @@
+.scrollbar{
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+.DialogPanel{
+    background: linear-gradient(to bottom, #0d0e0d, #41423f);
+    border-radius: 10px;
+    border: 1px solid #41423f;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+}

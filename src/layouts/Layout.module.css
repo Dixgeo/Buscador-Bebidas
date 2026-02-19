@@ -1,0 +1,6 @@
+.body {
+    background-color: #282927;
+    background: linear-gradient(to bottom, #0d0e0d, #41423f);
+    min-height: 100vh;
+    width: 100%;
+}
